@@ -27,7 +27,10 @@ Custom cursor themes collected for my Linux setup. Most of these cursor themes a
 | [Mint Fantome](./Mint%20Fantome/) | [GNOME-Look](https://www.gnome-look.org/p/2380144) |
 | [Yuurei Angel](./Yuurei%20Angel/) | [KDE Store](https://store.kde.org/p/2303824) |
 | [Black Cat](./Black%20Cat/) | Source not recorded |
+| [Chiikawa](./Chiikawa/) | [VGen](https://vgen.co/crazyghsot/product/-f2u-mouse-cursors-chiikawa/7abe1671-ef6e-4d1b-a5ef-d0bca62695b3) |
 
 ## Credits
 
-All cursor themes belong to their respective authors. Visit the original source pages for additional information and licensing.
+This repository is a personal collection of cursor themes gathered for my own use and enjoyment. I do not claim ownership of any third-party artwork or intend to sell or commercially exploit these works.
+
+All themes remain the property of their respective creators. Full credit belongs to the original authors. Please visit the original source pages for licensing information and usage permissions.
